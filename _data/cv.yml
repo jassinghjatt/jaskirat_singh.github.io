@@ -90,6 +90,9 @@ cv:
 
       - name: Scientific Computing
         keywords: NumPy, Pandas, SciPy, Matplotlib
+        
+      - name: Experimental Physics
+        keywords: Geiger--Müller counter experiments, gamma-ray spectroscopy, bubble-chamber studies, radiation surveys, particle-scattering simulations.
 
       - name: Research Tools
         keywords: Git, GitHub, LaTeX, VS Code
@@ -97,6 +100,7 @@ cv:
       - name: Embedded Systems & Instrumentation
         keywords: Arduino-based motor control and digital logic interfacing (555 timer, SR latch, logic ICs), L298N driver integration, stepper motor control, oscilloscope signal characterization.  
 
+        
     Languages:
 
       - name: English
@@ -111,15 +115,37 @@ cv:
       - name: Rajasthani
         summary: Native
 
+    Academic Achievements & Additional Training:   
+      - name: IISER Aptitude Test (IAT)
+        summary: All India Rank 919
+        
+      - name: National Entrance Screening Test (NEST)
+        summary: All India Rank 433
+        
+      - name: Common University Entrance Test (CUET)
+        summary: 99.6 percentile
+        
+      - name: CBSE Class XII Board Examinations
+        summary: 94\%
+        
+      - name: Plasma Physics and Applications
+        summary: IIT Roorkee (NPTEL)
+        
+      - name: Quantum Mechanics I
+        summary: IIT Bombay (NPTEL)
+        
+      - name: Particle Physics: An Introduction
+        summary: University of Geneva
+
     Interests:
 
       - name: Research Interests
         keywords:
+          - Computational Physics
           - Plasma Physics
           - Magnetically Confined Fusion
           - Nonlinear Dynamics
           - Physics-Informed Machine Learning
-          - Computational Physics
           - Transport Phenomena
           - Particle Scattering
           - Particle-Matter Interactions
