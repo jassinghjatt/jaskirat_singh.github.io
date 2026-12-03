@@ -1,6 +1,7 @@
+
 cv:
   name: Jaskirat Singh
-  label: BS-MS Physics Student
+  headline: BS-MS Physics Student
   email: ms23120@iisermohali.ac.in
   location: IISER Mohali, India
 
@@ -10,17 +11,18 @@ cv:
     - network: ORCID
       username: 0009-0005-2703-8505
 
-  summary: >
-    BS-MS Physics student at IISER Mohali working at the interface of computational physics, nonlinear dynamics, and particle interactions. Interested in physics-informed machine learning, plasma physics, magnetically confined fusion, transport phenomena, and nuclear mass systematics.
-
   sections:
+
+    Professional Summary:
+      - BS-MS Physics student at IISER Mohali working at the interface of computational physics, nonlinear dynamics, and particle interactions. Interested in physics-informed machine learning, plasma physics, magnetically confined fusion, transport phenomena, and nuclear mass systematics.
+
     Education:
       - institution: Indian Institute of Science Education and Research Mohali
         location: Mohali, India
         area: Physics (Major), Data Science (Minor)
-        studyType: BS-MS Integrated Program
-        start_date: 2023
-        end_date: Present
+        degree: BS-MS Integrated Program
+        start_date: "2023"
+        end_date: present
         highlights:
           - "CGPA: 8.91/10"
           - Merit-cum-Means Scholarship
@@ -28,155 +30,136 @@ cv:
 
       - institution: S.R.M. International School
         location: Hanumangarh, India
-        studyType: Senior Secondary (Class XII)
-        start_date: 2022
-        end_date: 2023
+        area: Science (Physics, Chemistry and Mathematics)
+        degree: Senior Secondary (Class XII)
+        start_date: "2022"
+        end_date: "2023"
         highlights:
           - "Percentage: 97.66%"
           - Physics and Mathematics Subject Topper
 
     Experience:
-
       - company: KTH Royal Institute of Technology
         position: Research Intern
         location: Stockholm, Sweden
-        start_date: 2025-05
-        end_date: 2026-05
+        start_date: "2025-05"
+        end_date: "2026-05"
         summary: Hierarchical Neural Filtering of Nuclear Mass Residuals and Spectral Signatures of Quantum Chaos
         highlights:
-          - Developed physics-informed neural frameworks for nuclear mass modeling
-          - Designed hybrid machine-learning corrections for global nuclear mass models
-          - Investigated spectral signatures and quantum-chaotic behaviour in mass residuals
+          - Developed physics-informed neural frameworks for nuclear mass modelling.
+          - Designed hybrid machine-learning corrections for global nuclear mass models.
+          - Investigated spectral signatures and quantum-chaotic behaviour in mass residuals.
 
       - company: IISER Mohali
         position: Research Intern
         location: Mohali, India
-        start_date: 2025-05
-        end_date: 2025-07
+        start_date: "2024-10"
+        end_date: "2025-07"
         summary: Scattering of Subatomic Particles and Related Phenomena
         highlights:
-          - Studied Rutherford scattering and alpha decay using WKB methods
-          - Investigated PIXE and ionization cross sections
-          - Analyzed proton, muon and charged-particle interactions
+          - Studied Rutherford scattering and alpha decay using WKB methods.
+          - Investigated Particle Induced X-ray Emission (PIXE) and ionisation cross-sections.
+          - Analysed proton, muon and charged-particle interactions.
 
       - company: IISER Mohali
         position: PHY204 Modern Physics Tutor
         location: Mohali, India
-        start_date: 2026-01
-        end_date: 2026-05
+        start_date: "2026-01"
+        end_date: "2026-05"
         highlights:
-          - Conducted help sessions for Modern Physics
-          - Taught Relativity, Quantum Mechanics, Nuclear Physics and Particle Physics
-
-
+          - Conducted help sessions for Modern Physics.
+          - Taught Relativity, Quantum Mechanics, Nuclear Physics and Particle Physics.
 
     Publications:
-
       - title: Hierarchical Neural Filtering of Nuclear Mass Residuals and Spectral Signatures of Quantum Chaos
         authors:
           - Jaskirat Singh
           - Chong Qi
-        publisher: arXiv
-        releaseDate: 2026
-        summary: arXiv:2606.08546 [nucl-th]. Submitted to Physical Review C and currently under review.
-    
+        date: "2026"
+        url: https://arxiv.org/abs/2606.08546
+        journal: arXiv:2606.08546 [nucl-th] — Submitted to Physical Review C; under peer review.
+
     Skills:
+      - label: Programming
+        details: Python (scientific computing and machine learning)
 
-      - name: Programming
-        keywords: Python(scientific computing & ML)
+      - label: Machine Learning
+        details: PyTorch, TensorFlow/Keras, PyTorch Geometric, scikit-learn
 
-      - name: Machine Learning
-        keywords: PyTorch, TensorFlow/Keras, PyTorch Geometric, scikit-learn.
+      - label: Scientific Computing
+        details: NumPy, Pandas, SciPy, Matplotlib
 
-      - name: Scientific Computing
-        keywords: NumPy, Pandas, SciPy, Matplotlib
-        
-      - name: Experimental Physics
-        keywords: Geiger--Müller counter experiments, gamma-ray spectroscopy, bubble-chamber studies, radiation surveys, particle-scattering simulations.
+      - label: Experimental Physics
+        details: Geiger–Müller counter experiments, gamma-ray spectroscopy, bubble-chamber studies, radiation surveys, particle-scattering simulations
 
-      - name: Research Tools
-        keywords: Git, GitHub, LaTeX, VS Code
-      
-      - name: Embedded Systems & Instrumentation
-        keywords: Arduino-based motor control and digital logic interfacing (555 timer, SR latch, logic ICs), L298N driver integration, stepper motor control, oscilloscope signal characterization.  
+      - label: Research Tools
+        details: Git, GitHub, LaTeX, VS Code, Jupyter Notebook
 
-        
+      - label: Embedded Systems & Instrumentation
+        details: Arduino-based motor control and digital logic interfacing (555 timer, SR latch, logic ICs), L298N driver integration, stepper motor control, oscilloscope signal characterization
+
     Languages:
+      - label: English
+        details: Fluent
 
-      - name: English
-        summary: Fluent
+      - label: Hindi
+        details: Native
 
-      - name: Hindi
-        summary: Native
+      - label: Punjabi
+        details: Native
 
-      - name: Punjabi
-        summary: Native
-      
-      - name: Rajasthani
-        summary: Native
+      - label: Rajasthani
+        details: Native
 
-    Academic Achievements & Additional Training:   
-      - name: IISER Aptitude Test (IAT)
-        summary: All India Rank 919
-        
-      - name: National Entrance Screening Test (NEST)
-        summary: All India Rank 433
-        
-      - name: Common University Entrance Test (CUET)
-        summary: 99.6 percentile
-        
-      - name: CBSE Class XII Board Examinations
-        summary: 94\%
-        
-      - name: Plasma Physics and Applications
-        summary: IIT Roorkee (NPTEL)
-        
-      - name: Quantum Mechanics I
-        summary: IIT Bombay (NPTEL)
-        
-      - name: Particle Physics: An Introduction
-        summary: University of Geneva
+    Academic Achievements & Additional Training:
+      - label: IISER Aptitude Test (IAT)
+        details: All India Rank 919
+
+      - label: National Entrance Screening Test (NEST)
+        details: All India Rank 433
+
+      - label: Common University Entrance Test (CUET)
+        details: 99.6 percentile
+
+      - label: CBSE Class XII Board Examinations
+        details: 94%
+
+      - label: Plasma Physics and Applications
+        details: IIT Roorkee (NPTEL)
+
+      - label: Quantum Mechanics I
+        details: IIT Bombay (NPTEL)
+
+      - label: Particle Physics: An Introduction
+        details: University of Geneva
 
     Interests:
-
-      - name: Research Interests
-        keywords:
-          - Computational Physics
-          - Plasma Physics
-          - Magnetically Confined Fusion
-          - Nonlinear Dynamics
-          - Physics-Informed Machine Learning
-          - Transport Phenomena
-          - Particle Scattering
-          - Particle-Matter Interactions
-          - Nuclear Mass Systematics
-
+      - label: Research Interests
+        details: Computational particle and nuclear physics; modelling particle interactions and transport phenomena; nuclear reaction systems and reactor physics; detector responses and interpretation of experimental observations; statistical inference and machine learning for physics-based modelling and analysis of scientific data.
 
     Projects:
-
-      - name: Nuclear Mass Hybrid Modeling Framework
-        summary: Physics-informed machine learning framework for nuclear mass prediction.
+      - name: Nuclear Mass Hybrid Modelling Framework
+        summary: Physics-informed machine-learning framework for nuclear mass prediction.
 
       - name: Scattering of Subatomic Particles and Related Phenomena
-        summary: Computational study of Rutherford scattering, quantum tunneling of alpha particles, and Particle Induced X-ray Emission (PIXE) using classical, quantum, and relativistic approaches.
-      
+        summary: Computational study of Rutherford scattering, quantum tunnelling of alpha particles, and Particle Induced X-ray Emission (PIXE) using classical, quantum, and relativistic approaches.
+
       - name: Adaptive Residual Partitioning Framework
-        summary: Iterative machine-learning framework that partitions residuals into dynamic categories, trains specialized predictors for each category, and updates the partitions during learning to improve structured residual modelling.
-      
+        summary: Iterative machine-learning framework that partitions residuals into dynamic categories, trains specialised predictors for each category, and updates the partitions during learning to improve structured residual modelling.
+
       - name: Academic Presentation — Entanglement-Assisted Classical Capacity of Noisy Quantum Channels
         summary: Graduate literature seminar (PHY631), IISER Mohali, 2026.
-      
+
       - name: Academic Presentation — Ancilla-Assisted Protection of Information
         summary: IDC352 scientific poster, technical report and oral presentation, IISER Mohali, 2026.
-        
-    References:
 
+    References:
       - name: Dr. Chong Qi
-        reference: |
-          KTH Royal Institute of Technology, Sweden; 
+        summary: |
+          KTH Royal Institute of Technology, Sweden
           Email: chongq@kth.se
 
       - name: Dr. Satyajit Jena
-        reference: |
-          IISER Mohali, India; 
+        summary: |
+          IISER Mohali, India
           Email: sjena@iisermohali.ac.in
