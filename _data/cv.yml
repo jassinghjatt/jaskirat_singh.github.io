@@ -158,11 +158,11 @@ cv:
 
     References:
       - name: Dr. Chong Qi
-        summary: |
+        reference: |
           KTH Royal Institute of Technology, Sweden
           Email: chongq@kth.se
 
       - name: Dr. Satyajit Jena
-        summary: |
+        reference: |
           IISER Mohali, India
           Email: sjena@iisermohali.ac.in
