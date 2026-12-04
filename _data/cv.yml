@@ -94,8 +94,8 @@ cv:
         details: Git, GitHub, LaTeX, VS Code, Jupyter Notebook
 
       - label: Embedded Systems & Instrumentation
-        details: Arduino-based motor control and digital logic interfacing (555 timer, SR latch, logic ICs), L298N driver integration, stepper motor control, oscilloscope signal characterization
-   
+        details: Arduino-based motor control and digital logic interfacing, L298N driver integration, stepper motor control, oscilloscope signal characterization
+          
     Languages:
       - name: English
         summary: Fluent
