@@ -4,7 +4,8 @@ cv:
   headline: BS-MS Physics Student
   email: ms23120@iisermohali.ac.in
   location: IISER Mohali, India
-
+  summary: >
+    BS-MS Physics student at IISER Mohali working at the interface of computational physics, nonlinear dynamics, and particle interactions. Interested in physics-informed machine learning, plasma physics, magnetically confined fusion, transport phenomena, and nuclear mass systematics.
   social_networks:
     - network: GitHub
       username: jassinghjatt
@@ -12,10 +13,7 @@ cv:
       username: 0009-0005-2703-8505
 
   sections:
-
-    Professional Summary:
-      - BS-MS Physics student at IISER Mohali working at the interface of computational physics, nonlinear dynamics, and particle interactions. Interested in physics-informed machine learning, plasma physics, magnetically confined fusion, transport phenomena, and nuclear mass systematics.
-
+  
     Education:
       - institution: Indian Institute of Science Education and Research Mohali
         location: Mohali, India
@@ -80,36 +78,36 @@ cv:
         journal: arXiv:2606.08546 [nucl-th] — Submitted to Physical Review C; under peer review.
 
     Skills:
-      - label: Programming
-        details: Python (scientific computing and machine learning)
+      - name: Programming
+        keywords: Python (scientific computing and machine learning)
 
-      - label: Machine Learning
-        details: PyTorch, TensorFlow/Keras, PyTorch Geometric, scikit-learn
+      - name: Machine Learning
+        keywords: PyTorch, TensorFlow/Keras, PyTorch Geometric, scikit-learn
 
-      - label: Scientific Computing
-        details: NumPy, Pandas, SciPy, Matplotlib
+      - name: Scientific Computing
+        keywords: NumPy, Pandas, SciPy, Matplotlib
 
-      - label: Experimental Physics
-        details: Geiger–Müller counter experiments, gamma-ray spectroscopy, bubble-chamber studies, radiation surveys, particle-scattering simulations
+      - name: Experimental Physics
+        keywords: Geiger–Müller counter experiments, gamma-ray spectroscopy, bubble-chamber studies, radiation surveys, particle-scattering simulations
 
-      - label: Research Tools
-        details: Git, GitHub, LaTeX, VS Code, Jupyter Notebook
+      - name: Research Tools
+        keywords: Git, GitHub, LaTeX, VS Code, Jupyter Notebook
 
-      - label: Embedded Systems & Instrumentation
-        details: Arduino-based motor control and digital logic interfacing (555 timer, SR latch, logic ICs), L298N driver integration, stepper motor control, oscilloscope signal characterization
-
+      - name: Embedded Systems & Instrumentation
+        keywords: Arduino-based motor control and digital logic interfacing (555 timer, SR latch, logic ICs), L298N driver integration, stepper motor control, oscilloscope signal characterization
+    
     Languages:
-      - label: English
-        details: Fluent
+      - name: English
+        summary: Fluent
 
-      - label: Hindi
-        details: Native
+      - name: Hindi
+        summary: Native
 
-      - label: Punjabi
-        details: Native
+      - name: Punjabi
+        summary: Native
 
-      - label: Rajasthani
-        details: Native
+      - name: Rajasthani
+        summary: Native
 
     Academic Achievements & Additional Training:
       - label: IISER Aptitude Test (IAT)
@@ -134,9 +132,14 @@ cv:
         details: University of Geneva
 
     Interests:
-      - label: Research Interests
-        details: Computational particle and nuclear physics; modelling particle interactions and transport phenomena; nuclear reaction systems and reactor physics; detector responses and interpretation of experimental observations; statistical inference and machine learning for physics-based modelling and analysis of scientific data.
-
+      - name: Research Interests
+        keywords:
+          - Computational particle and nuclear physics
+          - Modelling particle interactions and transport phenomena
+          - Nuclear reaction systems and reactor physics
+          - Detector responses and interpretation of experimental observations
+          - Statistical inference and machine learning for physics-based modelling
+          
     Projects:
       - name: Nuclear Mass Hybrid Modelling Framework
         summary: Physics-informed machine-learning framework for nuclear mass prediction.
