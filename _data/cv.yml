@@ -78,48 +78,23 @@ cv:
         journal: arXiv:2606.08546 [nucl-th] — Submitted to Physical Review C; under peer review.
 
     Skills:
-      - name: Programming
-        keywords:
-          - Python
-          - Scientific computing
-          - Machine learning
+      - label: Programming
+        details: Python, Scientific computing, Machine learning
 
-      - name: Machine Learning
-        keywords:
-          - PyTorch
-          - TensorFlow/Keras
-          - PyTorch Geometric
-          - scikit-learn
+      - label: Machine Learning
+        details: PyTorch, TensorFlow/Keras, PyTorch Geometric, scikit-learn
 
-      - name: Scientific Computing
-        keywords:
-          - NumPy
-          - Pandas
-          - SciPy
-          - Matplotlib
+      - label: Scientific Computing
+        details: NumPy, Pandas, SciPy, Matplotlib
 
-      - name: Experimental Physics
-        keywords:
-          - Geiger–Müller counters
-          - Gamma-ray spectroscopy
-          - Bubble chambers
-          - Particle-scattering simulations
+      - label: Experimental Physics
+        details: Geiger–Müller counters, Gamma-ray spectroscopy, Bubble chambers, Particle-scattering simulations
 
-      - name: Research Tools
-        keywords:
-          - Git
-          - GitHub
-          - LaTeX
-          - VS Code
-          - Jupyter Notebook
+      - label: Research Tools
+        details: Git, GitHub, LaTeX, VS Code, Jupyter Notebook
 
-      - name: Embedded Systems & Instrumentation
-        keywords:
-          - Arduino
-          - Digital logic
-          - L298N motor drivers
-          - Stepper motors
-          - Oscilloscope measurements
+      - label: Embedded Systems & Instrumentation
+        details: Arduino, Digital logic, L298N motor drivers, Stepper motors, Oscilloscope measurements
           
     Languages:
       - name: English
