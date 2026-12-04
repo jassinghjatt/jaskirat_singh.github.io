@@ -79,22 +79,47 @@ cv:
 
     Skills:
       - name: Programming
-        summary: Python (scientific computing and machine learning)
+        keywords:
+          - Python
+          - Scientific computing
+          - Machine learning
 
       - name: Machine Learning
-        summary: PyTorch, TensorFlow/Keras, PyTorch Geometric, scikit-learn
+        keywords:
+          - PyTorch
+          - TensorFlow/Keras
+          - PyTorch Geometric
+          - scikit-learn
 
       - name: Scientific Computing
-        summary: NumPy, Pandas, SciPy, Matplotlib
+        keywords:
+          - NumPy
+          - Pandas
+          - SciPy
+          - Matplotlib
 
       - name: Experimental Physics
-        summary: Geiger–Müller counters, gamma-ray spectroscopy, bubble chambers, particle-scattering simulations
+        keywords:
+          - Geiger–Müller counters
+          - Gamma-ray spectroscopy
+          - Bubble chambers
+          - Particle-scattering simulations
 
       - name: Research Tools
-        summary: Git, GitHub, LaTeX, VS Code, Jupyter Notebook
+        keywords:
+          - Git
+          - GitHub
+          - LaTeX
+          - VS Code
+          - Jupyter Notebook
 
       - name: Embedded Systems & Instrumentation
-        summary: Arduino, digital logic, L298N motor drivers, stepper motors, oscilloscope measurements
+        keywords:
+          - Arduino
+          - Digital logic
+          - L298N motor drivers
+          - Stepper motors
+          - Oscilloscope measurements
           
     Languages:
       - name: English
