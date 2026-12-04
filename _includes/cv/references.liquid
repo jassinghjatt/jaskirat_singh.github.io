@@ -1,0 +1,22 @@
+{% comment %}
+  Local compatibility override:
+  RenderCV entries in this repository use name/summary.
+  JSONResume-style entries use name/reference.
+{% endcomment %}
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for entry in entries %}
+    <li class="list-group-item">
+      {% if entry.icon %}
+        <i class="{{ entry.icon }}"></i>
+      {% endif %}
+      <strong>{{ entry.name }}</strong>
+      {% if entry.reference %}
+        <p>{{ entry.reference | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+      {% elsif entry.summary %}
+        <p>{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+      {% elsif entry.details %}
+        <p>{{ entry.details | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
