@@ -4,8 +4,7 @@ cv:
   headline: BS-MS Physics Student
   email: ms23120@iisermohali.ac.in
   location: IISER Mohali, India
-  summary: >
-    BS-MS Physics student at IISER Mohali working at the interface of computational physics, nonlinear dynamics, and particle interactions. Interested in physics-informed machine learning, plasma physics, magnetically confined fusion, transport phenomena, and nuclear mass systematics.
+  
   social_networks:
     - network: GitHub
       username: jassinghjatt
@@ -13,7 +12,8 @@ cv:
       username: 0009-0005-2703-8505
 
   sections:
-  
+    Professional Summary:
+      - BS-MS Physics student at IISER Mohali working at the interface of computational physics, nonlinear dynamics, and particle interactions. Interested in physics-informed machine learning, plasma physics, magnetically confined fusion, transport phenomena, and nuclear mass systematics.
     Education:
       - institution: Indian Institute of Science Education and Research Mohali
         location: Mohali, India
