@@ -13,7 +13,7 @@ cv:
 
   sections:
     Professional Summary:
-      - BS-MS Physics student at IISER Mohali working at the interface of computational physics, nonlinear dynamics, and particle interactions. Interested in physics-informed machine learning, plasma physics, magnetically confined fusion, transport phenomena, and nuclear mass systematics.
+      - bullet: "BS-MS Physics student at IISER Mohali working at the interface of computational physics, nonlinear dynamics, and particle interactions. Interested in physics-informed machine learning, plasma physics, magnetically confined fusion, transport phenomena, and nuclear mass systematics."
     Education:
       - institution: Indian Institute of Science Education and Research Mohali
         location: Mohali, India

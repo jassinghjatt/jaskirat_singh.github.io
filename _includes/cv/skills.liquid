@@ -1,0 +1,25 @@
+{% comment %}
+  Supports RenderCV entries (label/details) and JSONResume entries (name/keywords).
+{% endcomment %}
+<div class="card-text font-weight-light">
+  {% for entry in entries %}
+    <div class="skill-item">
+      {% if entry.icon %}
+        <i class="{{ entry.icon }}"></i>
+      {% endif %}
+      {% assign skill_name = entry.label | default: entry.name %}
+      {% assign skill_details = entry.details %}
+      <strong>{{ skill_name }}{% if entry.level %} ({{ entry.level }}){% endif %}:</strong>
+      {% if skill_details %}
+        {{ skill_details | markdownify | remove: '<p>' | remove: '</p>' }}
+      {% elsif entry.keywords %}
+        {{ entry.keywords | join: ', ' }}
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
+<style>
+  .skill-item {
+    padding: 0.5rem 0;
+  }
+</style>
